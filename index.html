@@ -36,22 +36,73 @@ label{display:block;color:#c7c0b5;font-size:10px;letter-spacing:2px;margin:18px 
 </main>
 <script>
 const players=[
-["тьерри анри","тиерри анри","thierry henry","henry"],["деннис бергкамп","bergkamp","dennis bergkamp"],["патрик виейра","patrick vieira","виейра","vieira"],["тоні адамс","тони адамс","tony adams","адамс"],["робер пирес","робер пірес","robert pires","pires"],["фредди люнгберг","freddie ljungberg","люнгберг","ljungberg"],["робин ван перси","robin van persie","ван перси"],["сеск фабрегас","cesc fabregas","фабрегас"],["ашли коул","ashley cole","эшли коул"],["райт","иан райт","ian wright","wright"],["давид райя","david raya","райя"],["букайо сака","bukayo saka","сака"],["мартин эдегор","мартин э́дегор","martin odegaard","odegaard","эодегор"],["деклан райс","declan rice","райс"],["габриэл магальяйнс","gabriel magalhaes","магальяйнс"],["габриэл мартинелли","gabriel martinelli","мартинелли"],["пьер-эмерик обамеянг","pierre-emerick aubameyang","обамеянг"],["месут озил","mesut ozil","озил"],["алексис санчес","alexis sanchez","санчес"],["эмануэль пети","emmanuel petit","пети"],["марсель дেসайи","marcel desailly"],["сильвен вильтор","сильвен вильторд","sylvain wiltord"],["эдди нкетиа","eddie nketiah","нкетиа"],["олександр зинченко","александр зинченко","oleksandr zinchenko","zinchenko"],["киран тирни","kieran tierney","тирни"],["уильям салиба","william saliba","салиба"],["гранит джака","granit xhaka","джака"],["тео уолкотт","theo walcott","уолкотт"],["санти касорла","santi cazorla","касорла"],["александр лакazетт","александр лаказетт","alexandre lacazette","лаказетт"],["эмилиано мартинес","emiliano martinez","мартинес"],["петр чех","petr cech","чех"],["йенс леманн","jens lehmann","леманн"],["сол кэмпбелл","sol campbell","кэмпбелл"],["клиши","gael clichy","гаэль клиши"],["клише","бакари санья","bacary sagna","санья"],["микель артета","mikel arteta","артета"]
+["тьерри анри","тиерри анри","thierry henry","henry","анри"],
+["деннис бергкамп","dennis bergkamp","bergkamp","бергкамп"],
+["патрик виейра","patrick vieira","виейра","vieira"],
+["тони адамс","тоні адамс","tony adams","адамс","adams"],
+["робер пирес","роберт пирес","robert pires","pires","пирес"],
+["фредди люнгберг","freddie ljungberg","люнгберг","ljungberg"],
+["робин ван перси","robin van persie","ван перси","van persie"],
+["сеск фабрегас","cesc fabregas","фабрегас","fabregas"],
+["ашли коул","эшли коул","ashley cole","коул"],
+["иан райт","иэн райт","ian wright","райт","wright"],
+["давид райя","david raya","райя","raya"],
+["букайо сака","bukayo saka","сака","saka"],
+["мартин эодегор","мартин эдэгор","martin odegaard","odegaard","одегор","эдегор"],
+["деклан райс","declan rice","райс","rice"],
+["габриэл магальяйнс","гבריאל магальяйнс","gabriel magalhaes","магальяйнс"],
+["габриэл мартинелли","gabriel martinelli","мартинелли"],
+["пьер эмeрик обамеянг","пьер эмерик обамеянг","pierre emerick aubameyang","обамеянг"],
+["месут озил","mesut ozil","озил","ozil"],
+["алексис санчес","alexis sanchez","санчес"],
+["эмануэль пети","emmanuel petit","пети"],
+["марсель дессайи","marcel desailly","дессайи"],
+["сильвен вильтор","сильвен вильторд","sylvain wiltord","вильторд"],
+["эдди нкетиа","eddie nketiah","нкетиа"],
+["олександр зинченко","александр зинченко","oleksandr zinchenko","зинченко"],
+["киран тирни","kieran tierney","тирни"],
+["уильям салиба","william saliba","салиба"],
+["гранит джака","granit xhaka","джака"],
+["тео уолкотт","theo walcott","уолкотт"],
+["санти касорла","santi cazorla","касорла"],
+["александр лаказетт","александр лакazетт","alexandre lacazette","лаказетт"],
+["эмилиано мартинес","emiliano martinez","мартинес"],
+["петр чех","петер чех","petr cech","чех"],
+["йенс леманн","jens lehmann","леманн"],
+["сол кэмпбелл","sol campbell","кэмпбелл"],
+["гаэль клиши","gael clichy","клиши"],
+["бакари санья","bacary sagna","санья"],
+["микель артета","mikel arteta","артета"],
+["аарон рамсдейл","aaron ramsdale","рамсдейл"],
+["олександр олександр?","alex oxlade chamberlain","окслеид чеймберлен","окслейд чеймберлен"],
+["джек уилшир","jack wilshere","уилшир","уилшер"],
+["томас росицки","tomas rosicky","росицки"],
+["джермейн пеннант","jermaine pennant","пеннант"],
+["никлас бендтнер","nicklas bendtner","бендтнер"],
+["оливье жиру","olivier giroud","жиру"],
+["тео уолкотт","theo walcott"],
+["бен уайт","ben white","уайт"],
+["томас парти","thomas partey","парти"],
+["кай хаверц","kai havertz","хаверц"],
+["леандро троссард","leandro trossard","троссард"],
+["юриен тимбер","jurrien timber","тимбер"],
+["рио фердинанд","rio ferdinand","фердинанд"]
 ];
 const managers=[["герберт чепмен","herbert chapman","чепмен"],["джордж эллисон","george allison","эллисон"],["том уиттакер","tom whittaker","уиттакер"],["берти ми","bertie mee","берти","mee"],["арсен венгер","arsene wenger","арсен","венгер","wenger"]];
 const stages=[
-{eyebrow:"ВОПРОС 01 / СОСТАВ",title:"Назови 11 игроков",story:"Назови любых 11 футболистов, которые когда-либо играли за «Арсенал». Можно писать имена через запятую или с новой строки. Порядок не важен.",clue:"Нужно 11 разных игроков. Подойдут легенды клуба и футболисты нынешнего состава. Регистр и раскладка не важны.",type:"players",hint:"Вспомни легенд вроде Анри, Бергкампа, Виейра, Адамса — и нынешних лидеров."},
+{eyebrow:"ВОПРОС 01 / СОСТАВ",title:"Назови 11 игроков",story:"Назови любых 11 футболистов, которые когда-либо играли за «Арсенал». Можно писать имена через запятую или с новой строки. Порядок не важен.",clue:"Нужно 11 разных игроков. Пиши фамилии или имена через запятую либо каждое с новой строки. Система простит небольшие опечатки и разные варианты написания.",type:"players",hint:"Вспомни легенд вроде Анри, Бергкампа, Виейра, Адамса — и нынешних лидеров."},
 {eyebrow:"ВОПРОС 02 / ИСТОРИЯ",title:"Два тренера-чемпиона",story:"Назови двух тренеров, с которыми «Арсенал» выигрывал чемпионат Англии за всю историю клуба.",clue:"Важно: речь о чемпионате Англии за всю историю клуба, а не только об АПЛ с 1992 года. Подойдут любые два тренера из списка.",type:"managers",hint:"Подсказка: Герберт Чепмен, Джордж Эллисон, Том Уиттакер, Берти Ми, Арсен Венгер."},
 {eyebrow:"ВОПРОС 03 / BIG MATCH",title:"Вечер на «Эмирейтс»",story:"Как закончился матч «Арсенал» — «Манчестер Юнайтед» на «Эмирейтс» 25 января 2026 года, в котором победил «Манчестер Юнайтед»?",clue:"Введи итоговый счёт в порядке команд из вопроса: сначала голы «Арсенала», затем голы «Манчестер Юнайтед».",type:"score",hint:"МЮ победил со счётом 3:2. Записывай в порядке команд из вопроса."}
 ];
 let current=0,unlocked=false;
 function norm(s){return s.toLowerCase().trim().replace(/[ё]/g,'е').replace(/[.,!?;:()[\]{}]/g,' ').replace(/[–—-]/g,' ').replace(/\s+/g,' ')}
 function splitNames(s){return s.split(/[,;\n]+/).map(x=>norm(x)).filter(Boolean)}
-function isMatch(input,aliases){return aliases.some(a=>norm(a)===input)}
+function editDistance(a,b){const row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let prev=row[0];row[0]=i;for(let j=1;j<=b.length;j++){const temp=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=temp}}return row[b.length]}
+function isMatch(input,aliases){const clean=norm(input);return aliases.some(alias=>{const target=norm(alias);if(clean===target)return true;const max=Math.max(clean.length,target.length);if(max<4)return false;const limit=max>=12?3:max>=8?2:1;return editDistance(clean,target)<=limit})}
 function startGame(){document.getElementById('intro').classList.add('hidden');document.getElementById('game').classList.remove('hidden');render()}
 function render(){const s=stages[current];document.getElementById('stageLabel').textContent='ВОПРОС '+String(current+1).padStart(2,'0')+' / 03';document.getElementById('progressLabel').textContent=Math.round(current/3*100)+'%';document.getElementById('fill').style.width=(current/3*100)+'%';document.getElementById('eyebrow').textContent=s.eyebrow;document.getElementById('questionTitle').textContent=s.title;document.getElementById('story').textContent=s.story;document.getElementById('clue').textContent=s.clue;document.getElementById('answer').value='';document.getElementById('answer').placeholder=s.type==='players'?'Например: Анри, Бергкамп, Виейра...':s.type==='managers'?'Например: Арсен Венгер, ...':'Введи счёт...';document.getElementById('answerLabel').textContent=s.type==='players'?'ТВОИ 11 ИГРОКОВ':s.type==='managers'?'ДВА ТРЕНЕРА':'ИТОГОВЫЙ СЧЁТ';document.getElementById('answer').rows=s.type==='players'?4:2;document.getElementById('feedback').textContent='';document.getElementById('feedback').className='feedback';document.getElementById('checkBtn').textContent='ПРОВЕРИТЬ';unlocked=false}
 function validate(s,raw){if(s.type==='score')return /^2\s*3$/.test(norm(raw));const entries=splitNames(raw);const found=[];const pool=s.type==='players'?players:managers;for(const entry of entries){const idx=pool.findIndex(a=>isMatch(entry,a));if(idx>=0&&!found.includes(idx))found.push(idx)}return {count:found.length,needed:s.type==='players'?11:2}}
-function checkAnswer(){if(unlocked){current++;if(current===stages.length){document.getElementById('game').classList.add('hidden');document.getElementById('finish').classList.remove('hidden');document.getElementById('fill').style.width='100%';document.getElementById('progressLabel').textContent='100%';return}render();return}const raw=document.getElementById('answer').value.trim(),s=stages[current];if(!raw){feedback('Сначала введи ответ.',true);return}const result=validate(s,raw);if(result===true){unlocked=true;feedback('ВЕРНО! Следующий вопрос открыт.',false);document.getElementById('checkBtn').textContent=current===2?'ПОЛУЧИТЬ НАВОДКУ':'СЛЕДУЮЩИЙ ВОПРОС';return}if(result&&typeof result==='object'){if(result.count>=result.needed){unlocked=true;feedback('ЗАСЧИТАНО! Найдено правильных ответов: '+result.count+'.',false);document.getElementById('checkBtn').textContent='СЛЕДУЮЩИЙ ВОПРОС'}else feedback('Пока '+result.count+' из '+result.needed+' правильных. Добавь ещё и проверь написание.',true);return}feedback('Пока неверно. Попробуй ещё раз.',true)}
+function checkAnswer(){if(unlocked){current++;if(current===stages.length){document.getElementById('game').classList.add('hidden');document.getElementById('finish').classList.remove('hidden');document.getElementById('fill').style.width='100%';document.getElementById('progressLabel').textContent='100%';return}render();return}const raw=document.getElementById('answer').value.trim(),s=stages[current];if(!raw){feedback('Сначала введи ответ.',true);return}const result=validate(s,raw);if(result===true){unlocked=true;feedback('ВЕРНО! Следующий вопрос открыт.',false);document.getElementById('checkBtn').textContent=current===2?'ПОЛУЧИТЬ НАВОДКУ':'СЛЕДУЮЩИЙ ВОПРОС';return}if(result&&typeof result==='object'){if(result.count>=result.needed){unlocked=true;feedback('ЗАСЧИТАНО! Найдено '+result.count+' разных игроков/тренеров.',false);document.getElementById('checkBtn').textContent='СЛЕДУЮЩИЙ ВОПРОС'}else feedback('Распознано '+result.count+' из '+result.needed+'. Попробуй фамилию, другое написание или проверь разделители.',true);return}feedback('Пока неверно. Попробуй ещё раз.',true)}
 function feedback(t,b){const f=document.getElementById('feedback');f.textContent=t;f.className=b?'feedback bad':'feedback'}
 function showHint(){feedback('ПОДСКАЗКА: '+stages[current].hint,false)}
 </script></body></html>
